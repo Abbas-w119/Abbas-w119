@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Muhammad Abbas 👋
 
-<!--
-**Abbas-w119/Abbas-w119** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student and Full-Stack Developer who enjoys building practical web applications and learning how things work under the hood.
 
-Here are some ideas to get you started:
+### 🚀 Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Full-stack development with **Laravel & React**
+* Improving my backend and software engineering skills
+* Building real-world projects during my development journey
+
+### 🛠️ Tools & Technologies
+
+**Languages:** C++, PHP, JavaScript, Python, SQL
+**Frontend:** HTML, CSS, React
+**Backend:** Laravel
+**Database:** MySQL, SQL
+**Tools:** Git, GitHub, VS Code
+
+
+### 📫 How to Reach Me
+
+* 💼 LinkedIn: [www.linkedin.com/in/muhammad-abbas-4a8b8b326](http://www.linkedin.com/in/muhammad-abbas-4a8b8b326)
+* 🐙 GitHub: https://github.com/Abbas-w119
+* 📧 Email: [muhammadabbasafridi004@gmail.com](mailto:muhammadabbasafridi004@gmail.com)
+
+
+> *Learning, building, and improving — one project at a time.*
