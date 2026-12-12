@@ -4,16 +4,16 @@ I'm a Computer Science student and Full-Stack Developer who enjoys building prac
 
 ### 🚀 Currently Working On
 
-* Full-stack development with **Laravel & React**
+* Full-stack development with **Express & React**
 * Improving my backend and software engineering skills
 * Building real-world projects during my development journey
 
 ### 🛠️ Tools & Technologies
 
-**Languages:** C++, PHP, JavaScript, Python, SQL
+**Languages:** JavaScript, TypeScript ,SQL
 **Frontend:** HTML, CSS, React
-**Backend:** Laravel
-**Database:** MySQL, SQL
+**Backend:** Node, Express, Nest
+**Database:** MySQL, PostreSQL
 **Tools:** Git, GitHub, VS Code
 
 
